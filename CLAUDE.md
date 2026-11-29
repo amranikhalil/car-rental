@@ -16,7 +16,7 @@ This starts both servers via `concurrently`:
 - **API** → `http://localhost:3000`
 - **Frontend** → `http://localhost:5173`
 
-Admin login: `admin@airsline.dz` / `admin123`
+Admin login: see seed script (credentials not stored in the repo)
 
 ---
 
