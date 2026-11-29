@@ -54,8 +54,8 @@ The app is a fullstack car rental platform with:
 - Output dir: `dist`
 - Add env vars:
   ```
-  VITE_CLOUDINARY_CLOUD_NAME=djqwzov3l
-  VITE_CLOUDINARY_UPLOAD_PRESET=airsline_preset
+  VITE_CLOUDINARY_CLOUD_NAME=<your-cloud-name>
+  VITE_CLOUDINARY_UPLOAD_PRESET=<your-upload-preset>
   VITE_API_URL=https://<your-railway-backend>.railway.app
   ```
 
@@ -94,7 +94,7 @@ DATABASE_URL=<railway-url> npm run seed
 
 - [ ] Railway backend URL returns a response
 - [ ] Vercel frontend loads and shows the login page
-- [ ] Login with `admin@airsline.dz` / `admin123` works
+- [ ] Admin login works
 - [ ] Cars list loads from Railway DB
 - [ ] Create a car with photos — uploads to Cloudinary, saves to Railway DB
 - [ ] Create a reservation — appears in admin panel
