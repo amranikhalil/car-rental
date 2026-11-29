@@ -157,6 +157,6 @@ Full stack, dans cet ordre :
 2. Backend : `curl http://localhost:3000/api/airports` → vérifier la forme/les champs.
 3. Frontend : ouvrir `http://localhost:5173/` → le dropdown hero liste les aéroports ; choisir un
    aéroport + dates → « Voir les voitures » → les résultats montrent le badge `code`.
-4. Admin : se connecter (`admin@airsline.dz` / `admin123`) → Voitures → création/édition montre le
+4. Admin : se connecter avec le compte admin → Voitures → création/édition montre le
    dropdown aéroport ; la table/le détail des Réservations montrent ville + code.
 5. Si le schéma a changé : relancer migration + `npm run seed`, puis revérifier les étapes 2–4.
